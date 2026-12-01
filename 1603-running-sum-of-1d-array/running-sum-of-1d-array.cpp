@@ -8,28 +8,6 @@ public:
             sum.push_back(total);
         }
         return sum;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-        
-        // vector<int>sum;
-        // int addVal=0;
-        // for(int i=0;i<nums.size();i++){
-        //     addVal=addVal+nums[i];
-        //     sum.push_back(addVal);
-        // }
-        // return sum;
         
     }
 };
