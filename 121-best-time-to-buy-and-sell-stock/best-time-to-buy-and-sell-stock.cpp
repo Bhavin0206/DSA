@@ -5,8 +5,9 @@ public:
         int best=0;
 
         for(int i=0;i<prices.size();i++){
+            int profit=prices[i]-mn;
             mn=min(prices[i],mn);
-            best=max(best,prices[i]-mn);
+            best=max(best,profit);
         }
         return best;
     }
