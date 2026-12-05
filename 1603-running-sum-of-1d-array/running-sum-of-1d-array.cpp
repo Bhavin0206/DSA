@@ -2,12 +2,32 @@ class Solution {
 public:
     vector<int> runningSum(vector<int>& nums) {
         int total=0;
-        vector<int> sum;
+        vector<int>rs;
         for(int i=0;i<nums.size();i++){
             total+=nums[i];
-            sum.push_back(total);
+            rs.push_back(total);
         }
-        return sum;
+        return rs;
+
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        // int total=0;
+        // vector<int> sum;
+        // for(int i=0;i<nums.size();i++){
+        //     total+=nums[i];
+        //     sum.push_back(total);
+        // }
+        // return sum;
         
     }
 };
