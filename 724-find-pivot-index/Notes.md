@@ -1,1 +1,1 @@
-<h2>find-pivot-index Notes</h2><hr>[ Time taken: 37m 37s ]
+<h2>find-pivot-index Notes</h2><hr>[ Time taken: 18m 49s ]
