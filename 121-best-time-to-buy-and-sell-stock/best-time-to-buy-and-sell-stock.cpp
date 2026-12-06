@@ -3,11 +3,9 @@ public:
     int maxProfit(vector<int>& prices) {
         int mn=INT_MAX;
         int best=0;
-
         for(int i=0;i<prices.size();i++){
-            int profit=prices[i]-mn;
-            mn=min(prices[i],mn);
-            best=max(best,profit);
+            mn=min(mn,prices[i]);
+            best=max(best,prices[i]-mn);
         }
         return best;
     }
