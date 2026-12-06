@@ -5,6 +5,7 @@ public:
         int best = 0;
         for (int i = 0; i < nums.size(); i++) {
             mn = min(mn, nums[i]);
+
             best = max(best, nums[i] - mn);
         }
         if (best > 0) {
