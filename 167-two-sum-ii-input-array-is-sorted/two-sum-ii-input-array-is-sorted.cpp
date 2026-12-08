@@ -12,8 +12,7 @@ public:
                 right--;
             }else {
                  left++;
-            }
-            
+            }  
         }
         return {};
     }
