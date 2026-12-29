@@ -1,33 +1,29 @@
 class Solution {
 public:
     vector<vector<int>> threeSum(vector<int>& nums) {
-        sort(nums.begin(), nums.end());
-        vector<vector<int>> res;
-        int n = nums.size();
+        sort(nums.begin(),nums.end());
+        vector<vector<int>>store;
+        for(int i=0;i<nums.size();i++){
+            int j=i+1;
+            int k=nums.size()-1;
+            if (i > 0 && nums[i] == nums[i - 1]) continue;
 
-        for (int i = 0; i < n - 2; i++) {
-            if (nums[i] > 0)
-                break; // 3 positives can't sum to 0
-            if (i > 0 && nums[i] == nums[i - 1])
-                continue; // skip duplicate i
-
-            int l = i + 1, r = n - 1;
-            while (l < r) {
-                int sum = nums[i] + nums[l] + nums[r];
-                if (sum == 0) {
-                    res.push_back({nums[i], nums[l], nums[r]});
-                    while (l < r && nums[l] == nums[l + 1])
-                        l++; // skip dup l
-                    while (l < r && nums[r] == nums[r - 1])
-                        r--; // skip dup r
-                    l++;
-                    r--;
-                } else if (sum < 0)
-                    l++;
-                else
-                    r--;
+            while(j<k){
+                int sum=nums[i]+nums[j]+nums[k];
+                if(sum==0){
+                    store.push_back({nums[i],nums[j],nums[k]});
+                    j++;
+                    k--;
+                    while (j < k && nums[j] == nums[j - 1]) j++;
+                    while (j < k && nums[k] == nums[k + 1]) k--;
+                }
+                else if(sum<0){
+                    j++;
+                }else{
+                    k--;
+                }
             }
         }
-        return res;
+        return store;
     }
 };
