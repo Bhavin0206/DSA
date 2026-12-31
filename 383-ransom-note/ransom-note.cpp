@@ -3,13 +3,11 @@ public:
     bool canConstruct(string ransomNote, string magazine) {
         unordered_map<char,int>freq;
 
-       
-
         for(int i=0;i<ransomNote.size();i++){
             freq[ransomNote[i]]++;
         }
         for(int j=0;j<magazine.size();j++){
-            if(freq.find(magazine[j])!=freq.end() && freq[magazine[j]]>0){
+            if(freq.find(magazine[j])!=freq.end()&& freq[magazine[j]]>0){
                 freq[magazine[j]]--;
             }
         }
